@@ -1,0 +1,43 @@
+    .cuerpo {
+      margin: 50px;
+      padding-bottom: 50px; /*así dejas que el footer respire un poco*/
+    }
+
+    .encabezado {
+      position: static; /*esto podría no estar, porque por defecto ya está en static*/
+    }
+
+    .menu {
+      position: sticky;
+      top: 0;
+      background-color: white; /* con esto visualmente se puede leer el menú sin que se "mezcle" con el texto de la descrption*/
+      z-index: 10; /*con esto el menu se coloca encima y al hacer scroll se ve sobre todo lo demás*/
+    }
+
+    .contenedor {
+      display:flex; /* con  esto, y estando description y extra dentro de div, pasan a ser hermanos y visualemente estarán uno junto al otro en la misma fila*/
+    }
+    
+
+    .description {
+      width: 80%;  /*este es hermano de extra*/
+    }
+
+    .extra {
+      position: relative; /*y viceversa*/ /*si lo pones en absolute no se posiciona según su posición original y se descoloca todo*/
+      right:0;
+      top: 0 ;
+      margin-left: 50px;
+      width: 30%;
+      background-color:aquamarine;
+      padding: 20px;
+    }
+
+    .legal {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+
+    
